@@ -1,6 +1,6 @@
 # Mis renders
 
-Galería para guardar renders ordenados por carpetas. Se instala como app (PWA) y funciona sin conexión.
+Galería para guardar renders (imágenes y videos) ordenados por carpetas. Se instala como app (PWA) y funciona sin conexión.
 
 ## Publicar en GitHub Pages
 

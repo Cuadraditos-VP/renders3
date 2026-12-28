@@ -1,6 +1,6 @@
 // Service worker de "Mis renders".
 // Cambiá VERSION cada vez que subas cambios a GitHub para que los celulares se actualicen.
-const VERSION = 'renders-v1';
+const VERSION = 'renders-v2';
 const SHELL = [
   './',
   './index.html',
